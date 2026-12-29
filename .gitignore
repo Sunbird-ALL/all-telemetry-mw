@@ -10,3 +10,7 @@ mochawesome-report
 .idea
 data
 docker-compose-local.yml
+
+# Local settings and secrets
+.env
+.env.*
